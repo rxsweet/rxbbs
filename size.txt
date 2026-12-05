@@ -1,2 +1,2 @@
 bbs/rxdb/rx.db: 39178240 bytes
-rxbbs.tar.gz: 6203191 bytes
+rxbbs.tar.gz: 6198484 bytes
